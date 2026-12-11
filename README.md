@@ -1,10 +1,16 @@
-![Matias Oliva — Information Systems Engineering, Universidad Tecnológica Nacional (UTN)](./assets/banner.png)
+![Matias Oliva — Advanced Information Systems Engineering Student, Universidad Tecnológica Nacional (UTN)](./assets/banner.png)
 
-<br>
+## Hi, I'm Matias 👋
 
-I'm an Information Systems Engineering student at **Universidad Tecnológica Nacional (UTN)** in Argentina. Most of my time goes into building backend and full-stack projects, working on language tooling, and digging into how systems behave under the hood.
+I'm an advanced Information Systems Engineering student at **Universidad Tecnológica Nacional (UTN)** in Argentina. Most of my time goes into building backend and full-stack projects, working on language tooling, and digging into how systems behave under the hood.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-matiasoliva-1B4D3E?style=flat-square&labelColor=15171A)](https://www.linkedin.com/in/matiasoliva/)
+<a href="https://www.linkedin.com/in/matiasoliva/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-light.png" />
+    <img alt="LinkedIn — /matiasoliva" src="./assets/linkedin-light.png" height="36" />
+  </picture>
+</a>
 
 ---
 
@@ -37,7 +43,9 @@ I'm an Information Systems Engineering student at **Universidad Tecnológica Nac
 
 <br>
 
-Estudio Ingeniería en Sistemas de Información en la **Universidad Tecnológica Nacional (UTN)**, Argentina. Paso la mayor parte del tiempo armando proyectos backend y full-stack, trabajando en herramientas de lenguajes y entendiendo cómo funcionan los sistemas por debajo.
+### Hola, soy Matias 👋
+
+Soy estudiante avanzado de Ingeniería en Sistemas de Información en la **Universidad Tecnológica Nacional (UTN)**, Argentina. Paso la mayor parte del tiempo armando proyectos backend y full-stack, trabajando en herramientas de lenguajes y entendiendo cómo funcionan los sistemas por debajo.
 
 #### Proyectos
 
