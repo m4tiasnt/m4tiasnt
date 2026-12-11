@@ -10,15 +10,20 @@ Lately I've been working mostly with Java, Spring Boot, TypeScript, and PostgreS
 
 ### Featured Projects
 
-#### [facturitas](https://github.com/m4tiasnt/facturitas)
-Full-stack electronic invoicing system integrated with Argentina's tax authority (**ARCA / AFIP** via `WSAA` and `WSFEv1`). Built to handle real-world authentication, invoice generation, and persistence end to end.  
-`Java 21` · `Spring Boot 3` · `PostgreSQL` · `TypeScript` · `Vite`
-
-#### [weft](https://github.com/m4tiasnt/weft)
-A custom domain-specific language (DSL) for branching text adventures, complete with a static analyzer, story-graph generator, and interactive runtime powered by ANTLR4.  
-`JavaScript` · `ANTLR4` · `Compilers / DSL`
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧾 <a href="https://github.com/m4tiasnt/facturitas">facturitas</a></h4>
+      <p>Full-stack electronic invoicing system integrated with Argentina's tax authority (<strong>ARCA / AFIP</strong> via <code>WSAA</code> and <code>WSFEv1</code>). Handles authentication, invoice generation, and persistence end to end.</p>
+      <p><code>Java 21</code> · <code>Spring Boot 3</code> · <code>PostgreSQL</code> · <code>TypeScript</code> · <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🕸️ <a href="https://github.com/m4tiasnt/weft">weft</a></h4>
+      <p>A custom domain-specific language (DSL) for branching text adventures, complete with a static analyzer, story-graph generator, and interactive runtime powered by ANTLR4.</p>
+      <p><code>JavaScript</code> · <code>ANTLR4</code> · <code>Compilers / DSL</code></p>
+    </td>
+  </tr>
+</table>
 
 ### Tech Stack
 
@@ -55,8 +60,20 @@ Estudio Ingeniería en Sistemas de Información en la UTN (Argentina). Paso la m
 
 #### Proyectos destacados
 
-- **[facturitas](https://github.com/m4tiasnt/facturitas)** — Sistema full-stack de facturación electrónica integrado con **ARCA / AFIP** (`WSAA` y `WSFEv1`), pensado para cubrir autenticación, emisión de comprobantes y persistencia de punta a punta. (`Java 21`, `Spring Boot 3`, `PostgreSQL`, `TypeScript`, `Vite`)
-- **[weft](https://github.com/m4tiasnt/weft)** — Lenguaje específico de dominio (DSL) para aventuras de texto ramificadas, con analizador estático, generador de grafos y runtime interactivo hecho con ANTLR4. (`JavaScript`, `ANTLR4`, `Compiladores / DSL`)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧾 <a href="https://github.com/m4tiasnt/facturitas">facturitas</a></h4>
+      <p>Sistema full-stack de facturación electrónica integrado con <strong>ARCA / AFIP</strong> (<code>WSAA</code> y <code>WSFEv1</code>), pensado para cubrir autenticación, emisión de comprobantes y persistencia de punta a punta.</p>
+      <p><code>Java 21</code> · <code>Spring Boot 3</code> · <code>PostgreSQL</code> · <code>TypeScript</code> · <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🕸️ <a href="https://github.com/m4tiasnt/weft">weft</a></h4>
+      <p>Lenguaje específico de dominio (DSL) para aventuras de texto ramificadas, con analizador estático, generador de grafos y runtime interactivo hecho con ANTLR4.</p>
+      <p><code>JavaScript</code> · <code>ANTLR4</code> · <code>Compiladores / DSL</code></p>
+    </td>
+  </tr>
+</table>
 
 #### Tecnologías
 - **Lenguajes:** Java, TypeScript, JavaScript, Python, C, SQL
